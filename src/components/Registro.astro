@@ -1,0 +1,155 @@
+---
+import astroLogo from '../assets/astro.svg';
+import background from '../assets/background.svg';
+
+---
+
+
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>OZIRIS - Registro</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="logo">
+        <h1>OZIRIS</h1>
+        <span>MUSIC</span>
+      </div>
+
+      <div class="card">
+        <h2>Crear cuenta</h2>
+
+        <form>
+          <label>Nombre:</label>
+          <input type="text" required />
+
+          <label>Apellido:</label>
+          <input type="text" required />
+
+          <div class="row">
+            <div>
+              <label>Fecha de nacimiento:</label>
+              <input type="date" required />
+            </div>
+
+            <div>
+              <label>País:</label>
+              <input type="text" required />
+            </div>
+          </div>
+
+          <label>Correo electrónico:</label>
+          <input type="email" required />
+
+          <label>Número de identidad:</label>
+          <input type="text" required />
+
+          
+          <button type="submit">Registrar</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0d0d0d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+.container {
+  text-align: center;
+}
+
+.logo h1 {
+  color: #7b2cbf;
+  margin-bottom: 0;
+}
+
+.logo span {
+  font-size: 14px;
+  letter-spacing: 3px;
+  color: #ccc;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 0 25px rgba(123, 44, 191, 0.2);
+  margin-top: 20px;
+}
+
+.card h2 {
+  margin-bottom: 20px;
+}
+
+label {
+  font-size: 12px;
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  color: #aaa;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #2a2a2a;
+  color: white;
+  outline: none;
+}
+
+input:focus {
+  border: 1px solid #7b2cbf;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row div {
+  flex: 1;
+}
+
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #7b2cbf;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #5a189a;
+}
+
+
+</style>
+
+
+
+
+
+
+
+

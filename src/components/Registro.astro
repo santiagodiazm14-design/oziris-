@@ -14,10 +14,8 @@ import background from '../assets/background.svg';
   <body>
     <div class="container">
       <div class="logo">
-        <h1>OZIRIS</h1>
-        <span>MUSIC</span>
+          <img src="oziris.jpg" alt="OZIRIS Logo" />
       </div>
-
       <div class="card">
         <h2>Crear cuenta</h2>
 
@@ -46,7 +44,10 @@ import background from '../assets/background.svg';
           <label>Número de identidad:</label>
           <input type="text" required />
 
-          
+          <div class="login-link">
+              ¿Ya tienes una cuenta? 
+              <a href="#">Iniciar sesión</a>
+          </div>
           <button type="submit">Registrar</button>
         </form>
       </div>
@@ -58,7 +59,7 @@ import background from '../assets/background.svg';
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
-  background: #0d0d0d;
+  background: #000000;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -70,15 +71,10 @@ body {
   text-align: center;
 }
 
-.logo h1 {
-  color: #7b2cbf;
-  margin-bottom: 0;
-}
-
-.logo span {
-  font-size: 14px;
-  letter-spacing: 3px;
-  color: #ccc;
+.logo img {
+  width: 200px;
+  margin-bottom: 3px;
+  filter: drop-shadow(0 0 0px rgba(0, 0, 0, 0));
 }
 
 .card {
@@ -86,7 +82,7 @@ body {
   padding: 30px;
   border-radius: 12px;
   width: 350px;
-  box-shadow: 0 0 25px rgba(123, 44, 191, 0.2);
+  box-shadow: 0 0 80px rgba(123, 44, 191, 0.2);
   margin-top: 20px;
 }
 
@@ -143,6 +139,22 @@ button:hover {
   background: #5a189a;
 }
 
+.login-link {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ccc;
+  text-align: center;
+}
+
+.login-link a {
+  color: #7b2cbf;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
 
 </style>
 
